@@ -185,61 +185,70 @@ footer{border-top:1px solid var(--line);padding:44px 60px;display:flex;justify-c
   </div>
 </header>
 
-<main>
-<section class="hero" id="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <div class="status rv"><i></i>Open to Cloud &amp; DevOps roles · Maharashtra, India</div>
-      <h1 class="rv" style="--d:.1s"><span>Mohit</span><span class="b">Koratkar</span></h1>
-      <p class="role rv" style="--d:.2s">Cloud &amp; DevOps Engineer</p>
-      <p class="lead rv" style="--d:.3s"><b>I'm a professional upcoming DevOps engineer who automates delivery pipelines, containers and AWS infrastructure.</b> Electronics &amp; Computer Engineering graduate from MIT Aurangabad, RHCSA certified, with an AWS cloud internship behind me.</p>
-      <div class="cta rv" style="--d:.4s">
-        <a class="btn solid" href="#projects">View projects</a>
-        <a class="btn" href="mailto:koratkarmohit6@gmail.com">Email me</a>
-        <a class="btn" href="resume.pdf">Get resume</a>
-      </div>
-    </div>
-    <div class="term rv" style="--d:.35s" aria-label="Terminal demo">
-      <div class="term-bar">ci-cd: build, push and deploy to nginx</div>
-      <div class="term-body" id="term">
-        <div class="l"><span class="p">$</span> docker build -t portfolio-nginx .</div>
-        <div class="l"><span class="g">Successfully built</span> portfolio-nginx:latest</div>
-        <div class="l"><span class="p">$</span> docker push mohitkoratkar/portfolio-nginx</div>
-        <div class="l"><span class="g">latest: pushed</span> to Docker Hub</div>
-        <div class="l"><span class="p">$</span> git push origin main</div>
-        <div class="l"><span class="a"># GitHub Actions: build → test → deploy to Nginx</span></div>
-        <div class="l"><span class="p">$</span> <span class="cursor"></span></div>
+  <main class="container">
+    <!-- 1. HERO SECTION -->
+    <section id="hero" class="hero">
+      <div>
+        <h1 class="hero-title">
+          Hello,<br>
+          This is <span class="text-pink">MOHIT KORATKAR</span>,<br>
+          I'm a Professional <span class="text-emerald">Upcoming Devops Engineer</span>.
+        </h1>
+
+        <div class="hero-socials">
+          <!-- GitHub -->
+          <a href="https://github.com/Mohitkoratkar" target="_blank" class="social-icon" aria-label="GitHub">
+            <svg width="28" height="28" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.7.5.9 5.3.9 11.6c0 4.6 3 8.5 7.2 9.9.5.1.7-.2.7-.5v-1.9c-2.9.6-3.5-1.1-3.5-1.1-.5-1.4-1.3-1.8-1.3-1.8-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 .1 1.7-.7 1.7-.7.9-1.6 2.5-1.2 3.2-.9.1-.7.4-1.2.7-1.5-2.3-.2-4.8-1.1-4.8-4.9 0-1.1.4-2 1.1-2.7-.1-.3-.5-1.4.1-2.9 0 0 .9-.3 3 .9.9-.2 2-.3 3-.3s2.1.1 3 .3c2.1-1.2 3-.9 3-.9.6 1.5.2 2.6.1 2.9.7.7 1.1 1.6 1.1 2.7 0 3.8-2.5 4.6-4.9 4.9.4.3.7 1 .7 2v3c0 .3.2.6.7.5 4.1-1.4 7.1-5.3 7.1-9.9C23.1 5.3 18.3.5 12 .5z"/></svg>
+          </a>
+          <!-- LinkedIn -->
+          <a href="https://www.linkedin.com/in/mohit-koratkar-7a8603239/" target="_blank" class="social-icon" aria-label="LinkedIn">
+            <svg width="28" height="28" fill="currentColor" viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1-.004 5.001A2.5 2.5 0 0 1 4.98 3.5zM3.5 9h3v11h-3V9zm7 0h2.88v1.5h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.6V20h-3v-5.3c0-1.27-.02-2.9-1.77-2.9-1.77 0-2.04 1.38-2.04 2.8V20h-3V9z"/></svg>
+          </a>
+          <!-- Email -->
+          <a href="mailto:koratkarmohit6@gmail.com" class="social-icon" aria-label="Email">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn-gradient-outline">
+            <span class="btn-gradient-inner">
+              Contact Me
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </span>
+          </a>
+
+          <a href="resume.pdf" target="_blank" class="btn-gradient-solid">
+            Get Resume
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          </a>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<div class="marquee" aria-hidden="true">
-  <div class="track" id="track">
-    <span>AWS</span><span>Docker</span><span>Linux (RHEL)</span><span>RHCSA</span><span>GitHub Actions</span><span>CI/CD</span><span>Nginx</span><span>Python</span><span>Bash</span><span>Git</span><span>Lambda</span><span>Load Balancer</span>
-  </div>
-</div>
+    <hr class="gradient-hr">
 
-<section id="about">
-  <div class="wrap about">
-    <div>
-      <h2 class="rv">Who I am.</h2>
-      <p class="rv">My name is <b>Mohit Koratkar</b>. I am an Electronics &amp; Computer Engineering graduate and <b>RHCSA-certified Cloud &amp; DevOps Engineer</b> with hands-on experience across <b>AWS</b> cloud services, <b>Docker</b> containerization, <b>CI/CD pipelines</b> (GitHub Actions), and <b>Linux</b> system administration.</p>
-      <p class="rv">I love automating infrastructure workflows with <b>Bash</b> and <b>Python</b>, configuring <b>Nginx</b> servers, and building scalable, resilient cloud architectures.</p>
-      <p class="rv">I'm open to Cloud Engineering, DevOps and Linux Administration roles. You can find my work on <a href="https://github.com/Mohitkoratkar">GitHub</a>.</p>
-    </div>
-    <div class="rv" style="--d:.15s">
-      <img class="photo" src="mohit.jpg/WhatsApp%20Image%202024-09-28%20at%2000.23.47_823de42a.jpg" alt="Portrait of Mohit Koratkar, Cloud and DevOps Engineer">
-      <dl class="facts">
-        <div><dt>Location</dt><dd>Maharashtra, India</dd></div>
-        <div><dt>Email</dt><dd><a href="mailto:koratkarmohit6@gmail.com">koratkarmohit6@gmail.com</a></dd></div>
-        <div><dt>GitHub</dt><dd><a href="https://github.com/Mohitkoratkar">Mohitkoratkar</a></dd></div>
-        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/mohit-koratkar-7a8603239/">mohit-koratkar-7a8603239</a></dd></div>
-        <div><dt>Status</dt><dd class="am">Open to work</dd></div>
-      </dl>
-    </div>
-  </div>
-</section>
+    <!-- 2. ABOUT SECTION -->
+    <section id="about">
+      <div class="about-grid">
+        <div>
+          <div class="about-label">Who I Am?</div>
+          <p class="about-text">
+            My name is Mohit Koratkar. I am an Electronics &amp; Computer Engineering graduate and RHCSA-certified Cloud &amp; DevOps Engineer with hands-on experience across AWS cloud services, Docker containerization, CI/CD pipelines (GitHub Actions), and Linux system administration. I love automating infrastructure workflows with Bash and Python, configuring Nginx servers, and building scalable, resilient cloud architectures.
+          </p>
+        </div>
+
+        <div class="about-img-box">
+          <img 
+            src="mohit.jpg/WhatsApp Image 2024-09-28 at 00.23.47_823de42a.jpg" 
+            alt="Mohit Koratkar"
+            onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80';"
+          />
+        </div>
+      </div>
+    </section>
 
 <section class="alt" id="skills">
   <div class="wrap">
